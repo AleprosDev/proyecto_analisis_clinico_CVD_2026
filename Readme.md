@@ -168,11 +168,11 @@ Aca tenés una lista de los temas de álgebra lineal que he trabajado a lo largo
 * Aproximación de bajo rango con $k$ componentes
 * Energía retenida (varianza/información acumulada) y error relativo de Frobenius
 
-#### Fuentes
+### Fuentes
 
 Citation
 
-Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone. BMC Medical Informatics and Decision Making 20, 16 (2020). [https://link.springer.com/article/10.1186/s12911-020-1023-5](link)
+Davide Chicco, Giuseppe Jurman: Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone. BMC Medical Informatics and Decision Making 20, 16 (2020). ([link](https://link.springer.com/article/10.1186/s12911-020-1023-5))
 License
 
 CC BY 4.0
